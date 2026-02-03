@@ -1,0 +1,39 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+frontend/node_modules/
+backend/target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Build files
+dist/
+frontend/dist/
+backend/target/
+
+# Docker
+*.container
+*.local
+
+# Miscellaneous
+*.bak
+*.swp
+*.tmp
